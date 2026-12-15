@@ -1,6 +1,6 @@
 # RankEcho for Claude
 
-![RankEcho](assets/icon.png)
+![RankEcho](.claude-plugin/icon.png)
 
 RankEcho connects Claude to the search data RankEcho already keeps for your websites. Ask in plain language and get answers from your own numbers, in Claude chat, Cowork and Claude Code.
 

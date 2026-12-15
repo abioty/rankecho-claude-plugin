@@ -17,7 +17,7 @@
     "aeo",
     "core-web-vitals"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://rankecho.io/connect",
   "supportUrl": "https://rankecho.io/contact",
   "privacyPolicyUrl": "https://rankecho.io/privacy",
