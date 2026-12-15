@@ -1,0 +1,25 @@
+{
+  "name": "rankecho",
+  "displayName": "RankEcho",
+  "version": "1.0.0",
+  "description": "Read your RankEcho search data in Claude: Google Search Console performance synced by RankEcho, ranked Opportunities, measured results, site crawl issues and Core Web Vitals. Read-only.",
+  "author": {
+    "name": "RankEcho",
+    "url": "https://rankecho.io"
+  },
+  "homepage": "https://rankecho.io/connect",
+  "repository": "https://github.com/abioty/rankecho-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "search-console",
+    "geo",
+    "aeo",
+    "core-web-vitals"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://rankecho.io/connect",
+  "supportUrl": "https://rankecho.io/contact",
+  "privacyPolicyUrl": "https://rankecho.io/privacy",
+  "termsOfServiceUrl": "https://rankecho.io/terms"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "rankecho",
+  "owner": {
+    "name": "RankEcho",
+    "url": "https://rankecho.io"
+  },
+  "plugins": [
+    {
+      "name": "rankecho",
+      "source": "./",
+      "description": "RankEcho search data in Claude (read-only)."
+    }
+  ]
+}
