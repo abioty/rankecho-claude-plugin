@@ -1,8 +1,8 @@
 {
   "name": "rankecho",
   "displayName": "RankEcho",
-  "version": "1.0.0",
-  "description": "Read your RankEcho search data in Claude: Google Search Console performance synced by RankEcho, ranked Opportunities, measured results, site crawl issues and Core Web Vitals. Read-only.",
+  "version": "1.1.0",
+  "description": "Find, fix and prove SEO and AI search wins in Claude: Google Search Console performance synced by RankEcho, Bing and Copilot data, ranked Opportunities, measured results, site crawl issues and Core Web Vitals. Claude can write the fix for an Opportunity and, if you allow it, mark it shipped once it is live.",
   "author": {
     "name": "RankEcho",
     "url": "https://rankecho.io"
@@ -15,7 +15,10 @@
     "search-console",
     "geo",
     "aeo",
-    "core-web-vitals"
+    "core-web-vitals",
+    "ai-visibility",
+    "bing-webmaster-tools",
+    "seo-audit"
   ],
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://rankecho.io/connect",

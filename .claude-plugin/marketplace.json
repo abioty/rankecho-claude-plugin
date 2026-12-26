@@ -8,7 +8,7 @@
     {
       "name": "rankecho",
       "source": "./",
-      "description": "RankEcho search data in Claude (read-only)."
+      "description": "RankEcho search data in Claude, from finding what to fix to shipping it."
     }
   ]
 }
