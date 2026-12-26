@@ -10,7 +10,7 @@ description: "Review a site's Bing search performance and Copilot citations with
 3. Call `list_opportunities` with `lens` `bing`.
 4. To compare with Google, call `get_site_overview` with `startDate` and `endDate` set to the Bing `range`.
 
-If Bing is not available, tell the user the workspace owner can connect it at https://rankecho.io/app/bing with a free Bing Webmaster Tools key. If Copilot citations are not available, say they come from the AI Performance export in Bing Webmaster Tools, uploaded on the same page.
+If Bing is not available, tell the user the workspace owner can connect it on the Bing page of their RankEcho workspace, which explains the free Bing Webmaster Tools step. If Copilot citations are not available, say they come from the AI Performance export in Bing Webmaster Tools, uploaded on the same page.
 
 Report: Bing clicks and impressions with their change, the queries and pages that do better on Bing than on Google, the pages Copilot cites most and the searches behind them, then up to three actions. Citations are not visits: do not turn one into the other.
 

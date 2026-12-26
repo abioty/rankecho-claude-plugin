@@ -6,7 +6,7 @@ description: "Set up RankEcho and get a first useful answer. Use when the user h
 # Get started
 
 1. Call `list_sites`.
-   - No sites: tell the user to open https://rankecho.io/app/google, connect Google Search Console and import a site, then reconnect RankEcho and tick that site.
+   - No sites: tell the user to sign in on the RankEcho website, open the Google page of their workspace, connect Google Search Console and import a site, then reconnect RankEcho and tick that site.
    - Several sites: ask which one to start with.
 2. Call `get_data_status`. Say which days are synced. If the import is still running, say so and go on: steps 4 and 5 do not need it.
 3. If data has synced, call `get_site_overview` with `range` `28d` and give clicks, impressions and position against the 28 days before, in one sentence.
