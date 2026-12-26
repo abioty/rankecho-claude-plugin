@@ -9,7 +9,7 @@ description: "Write the change for an SEO or AI search Opportunity and record it
 
 1. If the user has not said which Opportunity, call `list_opportunities` with `limit` 5 and ask which one, or take the first if they said to choose.
 2. Call `get_fix` with its `opportunityId`. It gives what to change, the page as it is now, the searches behind it, the business's confirmed facts and any draft RankEcho already holds.
-3. Write the finished text, not advice: the exact new title, description, heading, section or page, ready to paste. Follow `steps`, leave what `keep` lists alone, and start from `draft` when there is one.
+3. Write the finished text, not advice: the exact new title, description, heading, section or page, ready to paste. Cover what `steps` lists as needing to change, leave what `keep` lists alone, and start from `draft` when there is one.
 4. Show each part as current and new, side by side, so the user sees what changes. Say where on the page it goes.
 
 Use only facts from the page, the `facts` list or the user. Never state a fact marked `outdated`. Ask for a missing figure instead of making one up. If `read` is false, ask the user to paste the current text before replacing it. If RankEcho picked the page as the closest match, ask whether it is the right one. For `technical_regression`, give the steps instead of page text.

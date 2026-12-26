@@ -1,7 +1,5 @@
 # RankEcho for Claude
 
-![RankEcho](.claude-plugin/icon.png)
-
 RankEcho connects Claude to the search data RankEcho already keeps for your websites. Ask in plain language and get answers from your own numbers, in Claude chat, Cowork and Claude Code.
 
 ## What you can ask about
@@ -19,18 +17,13 @@ RankEcho connects Claude to the search data RankEcho already keeps for your webs
 3. Publish the change the way you normally do.
 4. Tell Claude it is live. RankEcho marks the Opportunity shipped, checks the page and measures the result.
 
-The plugin adds 15 skills for these jobs, among them `fix-and-ship`, `quick-wins`, `traffic-drop`, `ai-search-visibility`, `seo-report` and the weekly `search-review`.
+The plugin adds 15 skills for these jobs, among them fix and ship, quick wins, traffic drop, AI search visibility, SEO report and the weekly search review.
 
 ## Setup
 
 1. You need a RankEcho account with at least one site and, for search numbers, Google Search Console connected in RankEcho.
-2. Install the plugin from the Claude directory, or in Claude Code run:
-
-   ```
-   /plugin install rankecho --marketplace abioty/rankecho-claude-plugin
-   ```
-
-3. The first time Claude uses RankEcho, a browser window opens on rankecho.io.
+2. Add RankEcho from the Claude directory.
+3. The first time Claude uses RankEcho, a browser window opens on the RankEcho website.
 4. Sign in, tick the sites Claude may read, choose whether Claude may mark Opportunities shipped, and allow access.
 
 Connected before version 1.1.0? Your connection still only reads. Disconnect and connect again to let Claude mark work shipped.
@@ -39,9 +32,9 @@ You can remove the connection at any time from RankEcho under Search, Connection
 
 ## What this plugin runs and sends
 
-The plugin contains no code. It adds one remote MCP server, `https://rankecho.io/mcp`, that Claude reaches over HTTPS after you sign in with OAuth. Claude sends that server the questions it needs answered, such as a site, a date range or a page URL. The server returns only data for the sites you ticked.
+The plugin contains no code. It adds one connector, RankEcho's own remote MCP server on the RankEcho website, that Claude reaches over an encrypted connection after you sign in to RankEcho. Claude sends that server the questions it needs answered, such as a site, a date range or a page URL. The server returns only data for the sites you ticked.
 
-Every tool only reads except one: `mark_shipped`, which records in RankEcho that a change is live and reads that page to check it. It works only if you allowed it when you connected. The connection cannot change your website, Search Console, settings, billing or account, and it never starts a sync or crawl.
+Every tool only reads except one, Mark an Opportunity shipped. It records in RankEcho that a change is live and reads that page to check it. It works only if you allowed it when you connected. The connection cannot change your website, Search Console, billing or RankEcho account, and it never starts a sync or crawl.
 
 ## Example prompts
 
@@ -53,7 +46,4 @@ Every tool only reads except one: `mark_shipped`, which records in RankEcho that
 
 ## Privacy and support
 
-- Privacy policy: https://rankecho.io/privacy (see "Optional ChatGPT or Claude connection")
-- Terms: https://rankecho.io/terms
-- Documentation: https://rankecho.io/connect
-- Support: https://rankecho.io/contact
+The privacy policy, the terms, the setup guides and the contact page are linked at the foot of every page on the RankEcho website. The privacy policy has a section on the optional ChatGPT or Claude connection. This plugin's listing links the same pages.
