@@ -7,7 +7,7 @@ description: "Check a site's AI search visibility with RankEcho: how often ChatG
 
 1. Call `list_opportunities` with `lens` `geo` and `limit` 20. `aiTotals` covers every question asked: take every count from it. The list holds only the gaps, those where most services link a rival first, so do not count rivals from the list.
    - No audit has finished: the site has not been checked in AI answers yet. Say that plainly, never that it has no gaps. Tell the user to run an audit in RankEcho, which takes a few minutes, and offer what works today: steps 3 and 4.
-2. For the two or three gaps most worth winning, call `get_fix` with the `opportunityId`. `aiAnswers.runs` holds each service's latest answer with its date, its exact links and its words.
+2. For the two or three gaps most worth winning, call `get_fix` with the `opportunityId`. The `runs` of `aiAnswers` hold each service's latest answer with its date, its exact links and its words.
 3. Call `get_copilot_citations`. If available, give the latest 28 days against the 28 before and the most cited pages.
 4. If the user asks what people search for, call `list_ai_searches` for Google searches phrased like AI prompts, and `list_opportunities` with `lens` `aeo` for answer boxes.
 
