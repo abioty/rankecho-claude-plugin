@@ -1,23 +1,31 @@
 # RankEcho for Claude
 
-RankEcho connects Claude to the search data RankEcho already keeps for your websites. Ask in plain language and get answers from your own numbers, in Claude chat, Cowork and Claude Code.
+RankEcho is the full-loop SEO and AI search optimization platform that finds opportunities, helps you fix them, and proves the results. This plugin connects Claude to the search data RankEcho keeps for your websites. Ask in plain language and get answers from your own numbers, in Claude chat, Cowork and Claude Code.
+
+## New in version 2
+
+- Why Google traffic fell, in one answer: how sure it is, the day it began, which pages, what was edited before it, and what to do first.
+- The AI answers themselves: what each service said, on which day, and the exact pages it linked instead of yours.
+- Click estimates based on the clicks your site really gets, with the working behind each one.
+- Which pages to leave alone, and until when, because an earlier change is still being measured.
+- Two new skills, AI answer review and Before you edit, and every skill rewritten to need fewer steps.
 
 ## What you can ask about
 
-- Google Search Console performance synced by RankEcho: clicks, impressions, CTR and average position for any range up to 16 months, by page or by query, with period comparisons and winners and losers.
+- Google Search Console performance synced by RankEcho: clicks, impressions, CTR and average position for any range up to 16 months, by page, query, device or country, with period comparisons and winners and losers.
 - Searches where a page ranks just off page one, pages competing for the same query, pages and queries losing traffic, new and lost rankings, and CTR compared with a benchmark for the position.
 - Bing clicks and impressions, and Copilot citations, for sites that connect Bing Webmaster Tools or upload its export.
-- RankEcho's ranked Opportunities across Google, AI answers and answer boxes, and the measured before-and-after results of changes you marked done.
+- RankEcho's ranked Opportunities across Google, Bing, AI answers and answer boxes, how many AI answers link your site and which rivals they link instead, and the measured results of changes you made.
 - The latest site crawl's technical issues with their pages, Core Web Vitals, which pages stay indexed, and a 12-month traffic forecast.
 
 ## From finding to fixed
 
 1. Ask what to fix first.
-2. Ask Claude to write the fix. RankEcho gives it the page as it is now, the searches behind it and your confirmed facts.
+2. Ask Claude to write the fix. RankEcho gives it the page as it is now, the searches or AI answers behind it and your confirmed facts.
 3. Publish the change the way you normally do.
 4. Tell Claude it is live. RankEcho marks the Opportunity shipped, checks the page and measures the result.
 
-The plugin adds 15 skills for these jobs, among them fix and ship, quick wins, traffic drop, AI search visibility, SEO report and the weekly search review.
+The plugin adds 17 skills for these jobs, among them traffic drop, AI search visibility, AI answer review, before you edit, quick wins, fix and ship, SEO report and the weekly search review.
 
 ## Setup
 
@@ -38,7 +46,9 @@ Every tool only reads except one, Mark an Opportunity shipped. It records in Ran
 
 ## Example prompts
 
-- How did my site do in Google over the last 28 days?
+- Why did my Google traffic drop this month?
+- What did each AI service answer, and who did it link?
+- Which of my pages should I leave alone right now?
 - Which searches is my site close to page one for?
 - What should I fix first on my site?
 - Write the fix for my top Opportunity.
