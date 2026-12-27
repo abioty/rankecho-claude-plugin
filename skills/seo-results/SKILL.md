@@ -6,7 +6,7 @@ description: "Check whether an SEO or AI search change worked, using RankEcho's 
 # Did it work?
 
 1. Call `list_results`. These are tests read against pages and questions that were not changed.
-2. If the user names a page, call `get_page_evidence` for it: `measuring.records` lists every test, noticed edit and experiment on it, with the verdict or the reason there is none.
+2. If the user names a page, call `get_page_evidence` for it: `records` under `measuring` lists every test, noticed edit and experiment on it, with the verdict or the reason there is none.
 3. Call `get_action_results` for before-and-after clicks of changes marked done, and `list_experiments` for changes tried on a group of pages.
 4. If the user names a date with no test, call `compare_periods` around that date and say that it has no control.
 

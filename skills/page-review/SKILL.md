@@ -12,7 +12,7 @@ description: "Review one page of the user's site with RankEcho search data. Use 
 
 Report: what the page is found for, whether it is growing or falling, what holds it back, whether Google has it in its index and when it last visited, and up to five edits in order.
 
-If `measuring.leaveUntil` has a day, put it first: what is being measured, and that the edits wait until then unless the page is broken or wrong. If the user wants wording, write it as current and new.
+If `leaveUntil` under `measuring` has a day, put it first: what is being measured, and that the edits wait until then unless the page is broken or wrong. If the user wants wording, write it as current and new.
 
 ## Rules for every answer
 

@@ -8,18 +8,18 @@ description: "Explain a drop in a site's search traffic with RankEcho: how sure 
 1. Call `compare_periods` once, with the period the user named, or none for the last 28 synced days. Pass `compare` `year` only when they ask about last year. This one call follows a fall through pages, searches, devices, countries, edits and Google updates, so do not rebuild it from other tools.
 2. Only when the answer leaves a question open:
    - `happened` is `not_in_index`, `page_gone` or `unknown`: call `get_index_status`, and `get_site_crawl` with `severity` `high`.
-   - `firstStep.kind` is `site_access`, `site_wide` or `index`: call the same two to look for the cause.
+   - The `kind` of `firstStep` is `site_access`, `site_wide` or `index`: call the same two to look for the cause.
    - The user asks about Bing, or whether Google alone fell: call `get_bing_performance`.
    - The user asks about one page: call `get_page_evidence` for it.
    - The user asks which rankings were lost: call `list_new_lost_rankings`.
 
 Read the answer in this order:
 
-- `compared.totals` is false: the earlier period has no numbers to compare with. Say why, and call again with the dates in `instead` when they are given.
+- `totals` under `compared` is false: the earlier period has no numbers to compare with. Say why, and call again with the dates in `instead` when they are given.
 - `drop` is null: no fall was found. Say whether traffic is up or level, call the tool again with `dimension` `query`, name what grew, and finish with what to do next.
-- `drop.period.chosenBy` is `rankecho`: give the period asked for first, then the shorter one inside it with its dates.
-- `drop.site.certainty` is `unclear`: the numbers move as much by themselves. Do not call it a drop. A single page can still have clearly fallen: say which.
-- `weeksBefore.givesBack` near 1: the fall mostly gives back an earlier rise. Say so early, because it changes what to do.
+- `chosenBy` under the `period` of `drop` is `rankecho`: give the period asked for first, then the shorter one inside it with its dates.
+- `certainty` under the `site` of `drop` is `unclear`: the numbers move as much by themselves. Do not call it a drop. A single page can still have clearly fallen: say which.
+- `givesBack` under `weeksBefore` is near 1: the fall mostly gives back an earlier rise. Say so early, because it changes what to do.
 
 For a fall give: how much, on which days, and how sure it is; the day it began; the pages that carry it, each with what happened in the words of `inWords`; what can and cannot be the cause; devices and countries only when one stands out (`beside` is `more`); what to do first; and how to tell it worked, with the day to look.
 

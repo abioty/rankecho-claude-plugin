@@ -9,13 +9,13 @@ description: "Write the change for an SEO or AI search Opportunity and record it
 
 1. If the user has not said which Opportunity, call `list_opportunities` with `limit` 5 and ask which one, or take the first without a `leaveUntil` day if they said to choose.
 2. Call `get_fix` with its `opportunityId`. It gives what to change, the page as it is now, the searches or AI answers behind it, what is being measured, the business's confirmed facts and any draft RankEcho already holds.
-3. Check `measuring.leaveUntil`. If it has a day, say so before you write: publishing before then can cost the result of an earlier change. Write the text anyway if the user wants it ready.
-4. Write the finished text, not advice: the exact new title, description, heading, section or page, ready to paste. Cover what `change.steps` lists as needing to change, leave what `change.keep` lists alone, and start from `draft` or `suggestedTitle` when there is one.
-5. Show each part as current and new, side by side, so the user sees what changes. Say where on the page it goes, and how the result will be judged (`judging.text`).
+3. Check whether the page is being measured (`leaveUntil` under `measuring`). If it has a day, say so before you write: publishing before then can cost the result of an earlier change. Write the text anyway if the user wants it ready.
+4. Write the finished text, not advice: the exact new title, description, heading, section or page, ready to paste. Under `change`, cover what `steps` lists as needing to change, leave what `keep` lists alone, and start from `draft` or `suggestedTitle` when there is one.
+5. Show each part as current and new, side by side, so the user sees what changes. Say where on the page it goes, and how the result will be judged (`text` under `judging`).
 
-Use only facts from the page, the `facts` list or the user. Never state a fact marked outdated. Ask for a missing figure instead of making one up. If `page.read` is false, ask the user to paste the current text before replacing it. If RankEcho picked the page as the closest match, ask whether it is the right one and name those in `otherPages`. For an AI question, first read what the services took it to mean in `aiAnswers.runs`, then cover what the linked pages answer and this page does not. When their answers are about something else, say so and offer another Opportunity. If the brief says what stands in the way of being cited, deal with that first. Choose one page for the change, not several. For a technical problem, give the steps instead of page text.
+Use only facts from the page, the `facts` list or the user. Never state a fact marked outdated. Ask for a missing figure instead of making one up. If `read` under `page` is false, ask the user to paste the current text before replacing it. If RankEcho picked the page as the closest match, ask whether it is the right one and name those in `otherPages`. For an AI question, first read what the services took it to mean in the `runs` of `aiAnswers`, then cover what the linked pages answer and this page does not. When their answers are about something else, say so and offer another Opportunity. If the brief says what stands in the way of being cited, deal with that first. Choose one page for the change, not several. For a technical problem, give the steps instead of page text.
 
-If `judging.by` is `nothing`, say the change can still be right, but that no result can be measured, and promise none.
+If `by` under `judging` is `nothing`, say the change can still be right, but that no result can be measured, and promise none.
 
 ## Publish it
 

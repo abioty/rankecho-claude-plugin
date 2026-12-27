@@ -10,11 +10,11 @@ description: "Check with RankEcho whether a page is safe to edit now: what is be
 
 Answer yes, wait or only this first.
 
-- `measuring.leaveUntil` has a day: RankEcho is measuring an earlier change there. Another edit before that day can cost that result. Say what is being measured, since when, and the day it ends. A page that is broken, blocked or wrong should still be fixed at once.
+- `leaveUntil` under `measuring` has a day: RankEcho is measuring an earlier change there. Another edit before that day can cost that result. Say what is being measured, since when, and the day it ends. A page that is broken, blocked or wrong should still be fixed at once.
 - `measuring` is null: RankEcho could not tell. Say so instead of saying the page is free.
 - Nothing is being measured: say it is free to change, then protect what already works. Name the searches that bring it clicks, and the words in its title and headings that must stay.
 - Deleting or moving a page: give the clicks and searches it would put at risk, and say that a redirect is hard to undo.
-- `indexing.lastCrawlTime` is before the page's last change: Google has not seen that change yet, so today's numbers say nothing about it.
+- `lastCrawlTime` under `indexing` is before the page's last change: Google has not seen that change yet, so today's numbers say nothing about it.
 
 For a site, give two short lists: pages to leave alone with their days, and up to five pages that can change today, each with the edit worth most. If the user goes ahead, tell them to publish one change at a time per page, so its result can be read.
 

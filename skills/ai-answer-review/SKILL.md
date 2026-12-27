@@ -7,14 +7,14 @@ description: "Open the stored AI answers to one question with RankEcho: what Cha
 
 1. Find the question. If the user has not picked one, call `list_opportunities` with `lens` `geo` and `limit` 20 and choose the one closest to their words, or the first if they said to choose. Page with `offset` if it is not there.
 2. Call `get_fix` with its `opportunityId`.
-3. To see what the page that should answer is already found for, call `get_page_evidence` with the address in `page.url`.
+3. To see what the page that should answer is already found for, call `get_page_evidence` with the page address `get_fix` gives.
 
-From `aiAnswers.runs` give one row for each service: the day it was asked, whether it linked or named the site, the pages it linked, and a short quote of what it said. Use each service's run marked `latestAnswer`, and leave the others for the history.
+From the `runs` of `aiAnswers` give one row for each service: the day it was asked, whether it linked or named the site, the pages it linked, and a short quote of what it said. Use each service's run marked `latestAnswer`, and leave the others for the history.
 
 Then say, in this order:
 
 - What the services took the question to mean, in their own words. When they read it as something the site does not offer, say that the gap is not worth chasing.
-- What the linked pages have in common. You see their addresses and what the answer took from them, not the pages themselves: say so before you compare, or read them if you can open web pages here.
+- What the linked pages have in common. You see their addresses and what the answer took from them, not the pages themselves: say so before you compare.
 - Whether the miss is steady: give `history` for each service when it is there. One answer before and one after prove nothing, because answers change from day to day.
 - What to add to the user's page, or that a new page is needed, in one paragraph they could use.
 
