@@ -1,8 +1,8 @@
 {
   "name": "rankecho",
   "displayName": "RankEcho",
-  "version": "1.1.1",
-  "description": "Find, fix and prove SEO and AI search wins in Claude: Google Search Console performance synced by RankEcho, Bing and Copilot data, ranked Opportunities, measured results, site crawl issues and Core Web Vitals. Claude can write the fix for an Opportunity and, if you allow it, mark it shipped once it is live.",
+  "version": "2.0.0",
+  "description": "RankEcho is the full-loop SEO and AI search optimization platform that finds opportunities, helps you fix them, and proves the results. In Claude it explains why Google traffic fell, shows the AI answers that link a rival instead of your site, says which pages to leave alone, writes the fix and, if you allow it, marks it shipped once it is live.",
   "author": {
     "name": "RankEcho",
     "url": "https://rankecho.io"
@@ -18,7 +18,10 @@
     "core-web-vitals",
     "ai-visibility",
     "bing-webmaster-tools",
-    "seo-audit"
+    "seo-audit",
+    "traffic-drop",
+    "ai-citations",
+    "content-refresh"
   ],
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://rankecho.io/connect",
