@@ -4,11 +4,12 @@
     "name": "RankEcho",
     "url": "https://rankecho.io"
   },
+  "description": "Ready-made SEO and AI search jobs for your own website, on RankEcho's data.",
   "plugins": [
     {
       "name": "rankecho",
       "source": "./",
-      "description": "RankEcho search data in Claude, from finding what to fix to shipping it."
+      "description": "Ready-made SEO and AI search jobs for your own website, on RankEcho's data."
     }
   ]
 }
