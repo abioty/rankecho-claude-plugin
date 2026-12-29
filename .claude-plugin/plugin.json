@@ -1,8 +1,8 @@
 {
   "name": "rankecho",
-  "displayName": "RankEcho",
-  "version": "2.0.1",
-  "description": "RankEcho is the full-loop SEO and AI search optimization platform that finds opportunities, helps you fix them, and proves the results. In Claude it explains why Google traffic fell, shows the AI answers that link a rival instead of your site, says which pages to leave alone, writes the fix and, if you allow it, marks it shipped once it is live.",
+  "displayName": "RankEcho SEO plugin",
+  "version": "2.1.0",
+  "description": "RankEcho is the full-loop SEO and AI search optimization platform that finds opportunities, helps you fix them, and proves the results. In Claude it shows who ranks on Google now, explains why your traffic fell, shows the AI answers that link a rival instead of your site, says which pages to leave alone, writes the fix and, if you allow it, marks it shipped once it is live.",
   "author": {
     "name": "RankEcho",
     "url": "https://rankecho.io"
@@ -21,9 +21,11 @@
     "seo-audit",
     "traffic-drop",
     "ai-citations",
-    "content-refresh"
+    "content-refresh",
+    "google-rankings",
+    "ai-brand-sentiment"
   ],
-  "icon": "./.claude-plugin/icon.png",
+  "icon": "./icon.png",
   "documentationUrl": "https://rankecho.io/connect",
   "supportUrl": "https://rankecho.io/contact",
   "privacyPolicyUrl": "https://rankecho.io/privacy",
