@@ -1,4 +1,4 @@
-# RankEcho SEO plugin for Claude
+# RankEcho for Claude
 
 Nineteen ready-made SEO and AI search jobs for your own website. Ask who ranks above you on Google, why your traffic fell, which AI answers link a rival instead of you, or what you can fix today. Claude answers from the numbers RankEcho keeps for your site, writes the change for you to publish, and RankEcho measures whether it worked.
 

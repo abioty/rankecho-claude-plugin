@@ -1,7 +1,7 @@
 {
   "name": "rankecho",
-  "displayName": "RankEcho SEO plugin",
-  "version": "2.1.0",
+  "displayName": "RankEcho",
+  "version": "2.1.1",
   "description": "RankEcho is the full-loop SEO and AI search optimization platform that finds opportunities, helps you fix them, and proves the results. In Claude it shows who ranks on Google now, explains why your traffic fell, shows the AI answers that link a rival instead of your site, says which pages to leave alone, writes the fix and, if you allow it, marks it shipped once it is live.",
   "author": {
     "name": "RankEcho",
